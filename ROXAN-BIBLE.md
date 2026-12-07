@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101 and Claude Code 101 (badges earned 7 Dec 2026).
+Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026).
 
 1. Before any task
 
@@ -88,3 +88,30 @@ Claude.ai for general work. Claude Code for coding. Cowork for multi-step jobs. 
 - Before saying done, read the actual diff. Look for changes nobody asked for, weakened or skipped tests, and new packages or hard-coded values. Then get a second look from a clean context, a subagent that hasn't seen my reasoning.
 - Context is limited. Use /compact in the same task, /clear for a new one, /context to see what is using space. Send lookups that only need an answer to a subagent. Keep MCP servers and skill descriptions lean, and prefer a CLI like gh over an MCP server when one exists.
 - Permission modes: manual, accept edits, plan, auto. Ask before anything destructive or anything that leaves her computer.
+
+11. Delegating work well (Cowork, lessons 1 to 4, 11)
+
+- A task fits a hand-off when it is multi-step, produces or edits real files, or spans several tools. A single answer or brainstorm stays in chat.
+- Every delegated prompt names three things: the deliverable (format and length), the inputs (which folder, channel, date range, app), and the nuance Claude can't see (audience, cases to include). Ask the clarifying questions up front, then work.
+- Steer during the run. Don't wait until the end and regenerate.
+- Review the output like a draft from someone trusted but not yet known: does it meet the real goal, are the facts traceable to a source (list what was used), does any date, name or quote have no source. If mostly right, edit it. If wrong in a big way, the prompt was missing a key piece of context.
+
+12. Working safely (Cowork, lesson 11)
+
+- One dedicated working folder per task, never a catch-all. Back up anything irreplaceable somewhere out of reach. Test new workflows on copies.
+- Name destructive verbs exactly ("remove from the draft but keep the file"). Name bounds ("draft only, don't message anyone", "only these three files").
+- Scheduled and unattended tasks produce drafts first, never sends.
+- Anything that sends, posts, shares, submits or deletes gets Naomi's explicit yes. Claude prepares, she ships. Read each confirmation prompt, because most mistakes are clicked-through confirmations.
+- Stop the run if it touches files or sites nobody mentioned.
+
+13. Making things repeat (Cowork, lessons 3 and 5 to 8, 12 to 13)
+
+- Ladder: global instructions (rules for everything), project (one stream of work, with its own context and memory), skill (a process), plugin (several skills bundled around a job). Start at the bottom and climb only when the same thing gets repeated.
+- Scheduled tasks: do the task once, check the output, then turn that exact process into a schedule. Tasks that use only connectors run remotely. Tasks that use files or apps on the computer need it awake and the app open.
+- A skill is the instructions plus, only if needed, assets, references (examples of good output), and scripts (for steps that must run identically each time, like a one-page check on a CV).
+- Test every skill before relying on it: realistic prompts, with-skill against without-skill, feedback in plain words, one change at a time. It ships when the cases that matter are clearly better than the baseline and the cases it doesn't cover are written down.
+- Name skills specifically so they don't collide. One owner per shared skill, review on a rhythm.
+
+14. Browser work (Cowork, lesson 9)
+
+When a tool has no connector, use the browser: Claude reads and acts on the page while Naomi stays signed in and approves anything sensitive. Pull the data, then build the deliverable in the working folder. Narrow what Claude may act on for sensitive sites.

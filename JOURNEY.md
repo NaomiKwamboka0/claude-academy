@@ -21,3 +21,11 @@ Finished it the same evening. 12 lessons, notes in notes/claude-code-101/. The q
 The lesson that matters most for Roxan is hooks. Roxan is a hook, so now I know why she fires every time. I added a section to ROXAN-BIBLE.md on when to use a hook, CLAUDE.md or a skill, and a few upgrades to try: a check before anything is shown, a block on Claude co-author lines in my commits, and a sound when a task finishes.
 
 Next: Introduction to Claude Cowork.
+
+Introduction to Claude Cowork
+
+Done the same night. 14 lessons, notes in notes/cowork-intro/. Quiz was 10 questions and I got 10 of 10, but I first picked wrong on four of them (what runs remotely, what a folder lets Claude do, what Claude asks before doing, and how skills and plugins relate). I went back to the lessons for each one and changed them. Badge issued 7 December 2026.
+
+The ideas I'm taking for Roxan: the ladder from global instructions to project to skill to plugin, test every skill against what Claude would do without it before relying on it, and scheduled tasks for the SkyCastle read and the calendar, starting as drafts. Added sections 11 to 14 to ROXAN-BIBLE.md.
+
+Next: Introduction to Claude Tag.
