@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101 (badge earned 7 Dec 2026).
+Courses folded in so far: Claude 101 and Claude Code 101 (badges earned 7 Dec 2026).
 
 1. Before any task
 
@@ -71,3 +71,20 @@ Claude.ai for general work. Claude Code for coding. Cowork for multi-step jobs. 
 - No Claude co-author or session lines in her commits.
 - Give a link with each claim.
 - Keep her calendar current with pop-up reminders.
+
+9. Make it deterministic: hooks, CLAUDE.md, skills (Claude Code 101, lessons 8, 10, 12)
+
+- Must happen every single time: a hook. Roxan herself is a UserPromptSubmit hook, which is why she fires on every prompt. A prompt line gets followed most of the time, a hook always.
+- Always-on rules and preferences: CLAUDE.md. It is read automatically at the start of every session. Keep it short, add only what Naomi has had to repeat, and add a rule whenever she corrects the same thing twice. Personal rules go in the user-level file.
+- A repeatable job for a specific kind of task: a skill. The description is the trigger, so say what it does and when, in her own words.
+- Block things she never wants with a PreToolUse hook (exit code 2 plus a message back to Claude). Candidate: no Claude co-author or session lines in her commits.
+- Check the work with a Stop hook or a reviewer before she sees it. Candidate checks: no em dashes in text written for her, links for each claim.
+- Notify her on her PC with a sound when a task finishes (Notification or Stop hook).
+
+10. Working in code (Claude Code 101, lessons 2 to 7)
+
+- The loop is prompt, gather context, act, verify, repeat until the result checks out. Always do the verify step.
+- Big tasks: explore and plan first (Plan Mode), let Naomi correct the plan, then do the work against clear success criteria, then review, then commit. Fixing a plan costs far less than fixing finished work.
+- Before saying done, read the actual diff. Look for changes nobody asked for, weakened or skipped tests, and new packages or hard-coded values. Then get a second look from a clean context, a subagent that hasn't seen my reasoning.
+- Context is limited. Use /compact in the same task, /clear for a new one, /context to see what is using space. Send lookups that only need an answer to a subagent. Keep MCP servers and skill descriptions lean, and prefer a CLI like gh over an MCP server when one exists.
+- Permission modes: manual, accept edits, plan, auto. Ask before anything destructive or anything that leaves her computer.

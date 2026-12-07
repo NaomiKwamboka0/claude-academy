@@ -4,7 +4,7 @@ Source: https://academy.claude.com/courses (checked 7 Dec 2026). Tick a course w
 
 Start your journey
 - [x] Claude 101: 13 lessons, 1 quiz, 2.5 hr, badge (done 7 Dec 2026, 10/10)
-- [ ] Claude Code 101: 12 lessons, 1 quiz, 1.5 hr, badge
+- [x] Claude Code 101: 12 lessons, 1 quiz, 1.5 hr, badge (done 7 Dec 2026, 4/4)
 - [ ] Introduction to Claude Cowork: 14 lessons, 1 quiz, 2.5 hr, badge
 - [ ] Introduction to Claude Tag: 11 lessons, 1 quiz, 2.5 hr, badge
 - [ ] Claude Platform 101: 13 lessons, 1 quiz, 1.5 hr, badge
