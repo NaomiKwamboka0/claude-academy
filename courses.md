@@ -6,7 +6,7 @@ Start your journey
 - [x] Claude 101: 13 lessons, 1 quiz, 2.5 hr, badge (done 7 Dec 2026, 10/10)
 - [x] Claude Code 101: 12 lessons, 1 quiz, 1.5 hr, badge (done 7 Dec 2026, 4/4)
 - [x] Introduction to Claude Cowork: 14 lessons, 1 quiz, 2.5 hr, badge (done 7 Dec 2026, 10/10)
-- [ ] Introduction to Claude Tag: 11 lessons, 1 quiz, 2.5 hr, badge
+- [ ] Introduction to Claude Tag: 11 lessons read and noted 7 Dec 2026, quiz waiting (daily badge limit), badge
 - [ ] Claude Platform 101: 13 lessons, 1 quiz, 1.5 hr, badge
 
 Learn the products
@@ -40,5 +40,7 @@ Build with the API
 - [ ] Introduction to evals: 4 lessons, 1 quiz, 1 hr, badge
 - [ ] Claude with Amazon Bedrock: 65 lessons, 8 quizzes, 8 hr, badge
 - [ ] Claude on Google Cloud: 66 lessons, 9 quizzes, 8.5 hr, badge
+
+Daily limit found on 7 Dec 2026: the Academy gives at most 3 completion badges a day. After the third, the next quiz shows "This quiz opens again tomorrow." Lessons can still be read and noted, so the plan is to read ahead and take quizzes on the following days.
 
 Badge courses: 20 of 29. Total listed time is about 55 hours, so the plan is to go in order and not rush the quizzes.

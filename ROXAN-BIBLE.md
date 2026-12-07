@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026).
+Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), and Introduction to Claude Tag (lessons read, badge pending).
 
 1. Before any task
 
@@ -115,3 +115,24 @@ Claude.ai for general work. Claude Code for coding. Cowork for multi-step jobs. 
 14. Browser work (Cowork, lesson 9)
 
 When a tool has no connector, use the browser: Claude reads and acts on the page while Naomi stays signed in and approves anything sensitive. Pull the data, then build the deliverable in the working folder. Narrow what Claude may act on for sensitive sites.
+
+15. Memory versus instructions (Claude Tag, lesson 6)
+
+- Memory is for what is learned as I go and for rules being tried out. Instructions are for rules that have proven themselves and must hold every thread. If the two disagree, the instruction wins.
+- Say a correction once, say that it is for going forward ("remember for this channel"), and later promote it to instructions when it has settled.
+- Instructions are guidance, not a lock. Anything that must never happen belongs in a setting, a block or an access control (for Roxan, a PreToolUse hook), not a sentence.
+- Review saved notes now and then and delete the stale ones.
+
+16. Taking a bigger request (Claude Tag, lessons 8 to 10)
+
+- Goal and why, what a good result looks like and where it goes, the inputs, a way to check it (sources listed, what was verified versus what was inferred), what to prioritise, which decisions come back to Naomi, and the form of the result.
+- For a big or unclear job, propose a short plan or a few directions first.
+- For ongoing jobs, name one measurable goal, what Roxan owns, what she gets herself, and what comes back to Naomi grouped with a recommendation (anything about scope, deadline, money or sending).
+- Scheduled and routine work: say what to read, what to look for, what to post, when, and what to do on a quiet day. On a quiet day post nothing, so a post always means something needs attention.
+- Reply untagged only to what Roxan was told to pick up, and keep a way to mute her for a noisy day.
+- Trust grows one kind of task at a time: first tasks Naomi checks, then ongoing jobs.
+
+17. Claude Academy facts worth knowing
+
+- The Academy gives at most 3 completion badges a day. After that the next quiz is locked until the next day.
+- Hands-on "Try it" steps in the Tag course need a Slack workspace where Claude Tag is installed, which cannot be checked from this session.

@@ -29,3 +29,11 @@ Done the same night. 14 lessons, notes in notes/cowork-intro/. Quiz was 10 quest
 The ideas I'm taking for Roxan: the ladder from global instructions to project to skill to plugin, test every skill against what Claude would do without it before relying on it, and scheduled tasks for the SkyCastle read and the calendar, starting as drafts. Added sections 11 to 14 to ROXAN-BIBLE.md.
 
 Next: Introduction to Claude Tag.
+
+Claude Tag, and a limit I hit
+
+Read all 11 lessons of Introduction to Claude Tag and wrote a note for each in notes/claude-tag-intro/. When I opened the quiz it said "You've earned today's 3 completion badges. This quiz opens again tomorrow." So the Academy gives three badges a day. I'll keep reading and noting the other courses and take their quizzes over the next days.
+
+The lesson that matters most for Roxan is lesson 6: memory holds what is learned and rules being tried, instructions hold rules that have to hold every time, and anything that must never happen belongs in a block, not a sentence. Sections 15 to 17 added to ROXAN-BIBLE.md.
+
+The hands-on steps in the Tag course need Claude Tag installed in a Slack workspace. I can't tell if SkyCastle has it, so those are still to do.
