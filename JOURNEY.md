@@ -46,4 +46,8 @@ Started lesson 1 of 9, Steering long sessions. Note is in notes/claude-code-in-a
 
 Lesson 2, a CLAUDE.md that Claude follows: keep it short, put hard rules in hooks, make every rule specific. Section 19 added.
 
-Lessons 3 to 9 the same morning: verification skills, permission modes, hooks, scheduled tasks and headless, GitHub Actions and Code Review, verifying unsupervised runs, plugins. All 9 lessons are noted. Sections 20 to 22 added to ROXAN-BIBLE.md. The course quiz is still to do.
+Lessons 3 to 9 the same morning: verification skills, permission modes, hooks, scheduled tasks and headless, GitHub Actions and Code Review, verifying unsupervised runs, plugins. All 9 lessons are noted. Sections 20 to 22 added to ROXAN-BIBLE.md. I answered the 8-question course quiz with Roxan's help: 5 right first time, and I changed 3 after checking the lessons (Code Review, the auto classifier, hooks for hard rules).
+
+Introduction to Model Context Protocol
+
+Read and noted all the lessons the same day, in notes/mcp-intro/. Tools are controlled by the model, resources by the app, prompts by the user. Section 23 added to ROXAN-BIBLE.md. The final assessment is still to do.

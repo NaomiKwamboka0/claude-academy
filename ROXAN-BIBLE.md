@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and all 9 lessons of Claude Code in action (quiz pending).
+Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and all 9 lessons of Claude Code in action (quiz pending), and the lessons of Introduction to MCP (final assessment pending).
 
 1. Before any task
 
@@ -177,3 +177,10 @@ When a tool has no connector, use the browser: Claude reads and acts on the page
 - Same prompt on a trigger: a cloud scheduled task first (/schedule). Needs my own environment: claude -p. Steadier CI: --bare. Inside an app: the Agent SDK.
 - GitHub Action runs get limits: --max-turns, --allowedTools starting read-only, --permission-mode dontAsk.
 - Plugins run code with my privileges. Read hooks.json, .mcp.json, bin/ and plugin.json before installing. Only from trusted sources.
+
+23. MCP in one line each (Introduction to MCP)
+
+- An MCP server hands over ready-made tools, resources and prompts, so nobody writes the integration code. MCP is not tool use. Tool use is how Claude calls them.
+- Tools are model-controlled (Claude decides). Resources are app-controlled (read-only data for the UI or context). Prompts are user-controlled (a click or slash command).
+- Need a new ability: tool. Need data in the app or the prompt: resource. Need a repeatable workflow the user starts: prompt.
+- Test any server I build in the inspector first (mcp dev mcp_server.py).

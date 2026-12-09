@@ -11,7 +11,7 @@ Start your journey
 
 Learn the products
 - [ ] Claude Code in action: 9 lessons, 1 quiz, 1 hr, badge (all 9 lessons read and noted 9 Dec 2026, quiz waiting)
-- [ ] Introduction to Model Context Protocol: 10 lessons, 1 quiz, 1 hr, badge
+- [ ] Introduction to Model Context Protocol: 10 lessons, 1 quiz, 1 hr, badge (lessons read and noted 9 Dec 2026, final assessment waiting)
 - [ ] Model Context Protocol: Advanced topics: 11 lessons, 1 quiz, 1.5 hr, badge
 - [ ] Introduction to subagents: 4 lessons, 45 min, no badge listed
 - [ ] Introduction to agent skills: 6 lessons, 1 hr, no badge listed
