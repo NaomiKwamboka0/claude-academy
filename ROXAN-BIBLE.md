@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and lesson 1 of Claude Code in action (in progress).
+Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and lessons 1 and 2 of Claude Code in action (in progress).
 
 1. Before any task
 
@@ -145,3 +145,13 @@ When a tool has no connector, use the browser: Claude reads and acts on the page
 - /goal only with a condition the output can prove, like tests passing. The evaluator reads the transcript only.
 - /loop to watch CI or a deploy.
 - Parallel sessions get a worktree each. Put env files and local config in .worktreeinclude.
+
+19. Writing CLAUDE.md rules (Claude Code in action, lesson 2)
+
+- CLAUDE.md is guidance. Anything that must never happen goes in a pre-tool-use hook.
+- Keep it short. Delete any line that can't be justified.
+- Make each rule checkable and name the replacement: "use named exports", not "don't use default exports".
+- Plain wording, no IMPORTANT or YOU MUST.
+- Imports tidy the file but don't reduce context.
+- Personal rules go in ~/.claude/CLAUDE.md, repo-only notes in CLAUDE.local.md (git-ignored).
+- When Claude misses a rule, treat it as a bug: fix the rule.

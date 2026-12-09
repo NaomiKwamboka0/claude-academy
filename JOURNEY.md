@@ -43,3 +43,5 @@ The hands-on steps in the Tag course need Claude Tag installed in a Slack worksp
 Claude Code in action
 
 Started lesson 1 of 9, Steering long sessions. Note is in notes/claude-code-in-action/. Scope with plan mode, then steer with compact, rewind, goal, loop and worktrees. I'm doing the 4-question quiz myself. Added section 18 to ROXAN-BIBLE.md.
+
+Lesson 2, a CLAUDE.md that Claude follows: keep it short, put hard rules in hooks, make every rule specific. Section 19 added.
