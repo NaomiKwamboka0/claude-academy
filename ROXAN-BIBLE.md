@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and lessons 1 and 2 of Claude Code in action (in progress).
+Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and all 9 lessons of Claude Code in action (quiz pending).
 
 1. Before any task
 
@@ -155,3 +155,25 @@ When a tool has no connector, use the browser: Claude reads and acts on the page
 - Imports tidy the file but don't reduce context.
 - Personal rules go in ~/.claude/CLAUDE.md, repo-only notes in CLAUDE.local.md (git-ignored).
 - When Claude misses a rule, treat it as a bug: fix the rule.
+
+20. Checking work, especially unattended (Claude Code in action, lessons 3 and 8)
+
+- The less Naomi watched, the more to verify. Done means the checks were run and seen, not that the code looks right.
+- Read the diff before the summary. Use git diff with the starting commit, then git status and open new files. Look for files outside the plan and for tests weakened to pass.
+- Tests are a gate: a Stop hook that blocks until they pass, a PostToolUse hook that lints after edits.
+- A repeated multi-step check is a skill (lean SKILL.md, scripts in the folder).
+- Get a cold second opinion from a fresh session or subagent.
+- Unattended runs stay in auto mode, never bypass.
+
+21. Permission modes and hooks (lessons 4 and 5)
+
+- Modes: manual, accept edits, plan, auto (shift-tab), don't ask for CI and overnight, bypass only in a container or VM.
+- The auto classifier checks danger, not correctness. Pair it with a stop hook that runs tests.
+- Hooks: event, matcher, command. Exit 2 blocks, exit 1 does not. A Stop hook that runs tests blocks with JSON and exit 0.
+- PreToolUse can allow, deny, ask or rewrite a call. A failing hook usually doesn't block, so test every hook.
+
+22. Automating and sharing (lessons 6, 7 and 9)
+
+- Same prompt on a trigger: a cloud scheduled task first (/schedule). Needs my own environment: claude -p. Steadier CI: --bare. Inside an app: the Agent SDK.
+- GitHub Action runs get limits: --max-turns, --allowedTools starting read-only, --permission-mode dontAsk.
+- Plugins run code with my privileges. Read hooks.json, .mcp.json, bin/ and plugin.json before installing. Only from trusted sources.

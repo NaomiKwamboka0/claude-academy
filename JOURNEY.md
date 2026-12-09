@@ -45,3 +45,5 @@ Claude Code in action
 Started lesson 1 of 9, Steering long sessions. Note is in notes/claude-code-in-action/. Scope with plan mode, then steer with compact, rewind, goal, loop and worktrees. I'm doing the 4-question quiz myself. Added section 18 to ROXAN-BIBLE.md.
 
 Lesson 2, a CLAUDE.md that Claude follows: keep it short, put hard rules in hooks, make every rule specific. Section 19 added.
+
+Lessons 3 to 9 the same morning: verification skills, permission modes, hooks, scheduled tasks and headless, GitHub Actions and Code Review, verifying unsupervised runs, plugins. All 9 lessons are noted. Sections 20 to 22 added to ROXAN-BIBLE.md. The course quiz is still to do.
