@@ -21,7 +21,7 @@ Learn the products
 Become AI fluent
 - [ ] AI Fluency: Framework and foundations: 14 lessons, 1 quiz, 4 hr, badge
 - [ ] AI capabilities and limitations: 13 lessons, 1 quiz, 3.5 hr, badge
-- [ ] Building effective human-agent teams (beta): 5 lessons, 1 quiz, 45 min, badge
+- [ ] Building effective human-agent teams (beta): 5 lessons, 1 quiz, 45 min, badge (all 5 lessons read and noted 9 Dec 2026, quiz waiting)
 
 AI Fluency, for your world (no badge listed)
 - [ ] For builders: 9 lessons, 1 quiz

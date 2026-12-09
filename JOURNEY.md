@@ -51,3 +51,7 @@ Lessons 3 to 9 the same morning: verification skills, permission modes, hooks, s
 Introduction to Model Context Protocol
 
 Read and noted all the lessons the same day, in notes/mcp-intro/. Tools are controlled by the model, resources by the app, prompts by the user. Section 23 added to ROXAN-BIBLE.md. The final assessment is still to do.
+
+Building effective human-agent teams
+
+Read all 5 lessons the same afternoon and wrote a note for each in notes/human-agent-teams/. The idea that stayed with me: if it isn't written down where the agent can reach it, the agent doesn't know it exists. Roxan is still single-player today. She acts as me, and only I see what she does. Added section 24 to ROXAN-BIBLE.md. The course quiz is still to do, and the reflection questions in each note are mine.

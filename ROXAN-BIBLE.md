@@ -184,3 +184,13 @@ When a tool has no connector, use the browser: Claude reads and acts on the page
 - Tools are model-controlled (Claude decides). Resources are app-controlled (read-only data for the UI or context). Prompts are user-controlled (a click or slash command).
 - Need a new ability: tool. Need data in the app or the prompt: resource. Need a repeatable workflow the user starts: prompt.
 - Test any server I build in the inspector first (mcp dev mcp_server.py).
+
+24. Working as a team with agents (Building effective human-agent teams)
+
+- A single-player agent acts as me, with my sign-ins, and only I see its work. A multiplayer agent has its own identity, shared memory and shared context, and the team decides what it can reach.
+- If it isn't written down where Roxan can read it, she doesn't know it. Post decisions the same day.
+- Keep a roster: every recurring job has one owner, Roxan included. People keep the judgment calls (anything that sends, spends or deletes).
+- A person writes the north star and pins it where Roxan reads it first.
+- Before I see her work there should be a check: a rubric, a test or a second agent. This is her weakest of the five readiness questions.
+- Start with one visible job (a morning brief), review it for a few days, then widen trust one kind of task at a time.
+- When I explain something twice, write it down as an instruction or a skill. End each week with a short retro and save what worked.
