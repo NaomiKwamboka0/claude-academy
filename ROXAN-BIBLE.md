@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), and Introduction to Claude Tag (lessons read, badge pending).
+Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and lesson 1 of Claude Code in action (in progress).
 
 1. Before any task
 
@@ -136,3 +136,12 @@ When a tool has no connector, use the browser: Claude reads and acts on the page
 
 - The Academy gives at most 3 completion badges a day. After that the next quiz is locked until the next day.
 - Hands-on "Try it" steps in the Tag course need a Slack workspace where Claude Tag is installed, which cannot be checked from this session.
+
+18. Long coding sessions (Claude Code in action, lesson 1)
+
+- Plan mode first. Read the whole plan and fix gaps before any code.
+- Compact with a focus line, never bare: /compact Focus on X.
+- Wrong turn: rewind (Escape twice), don't argue.
+- /goal only with a condition the output can prove, like tests passing. The evaluator reads the transcript only.
+- /loop to watch CI or a deploy.
+- Parallel sessions get a worktree each. Put env files and local config in .worktreeinclude.

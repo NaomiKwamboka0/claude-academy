@@ -10,7 +10,7 @@ Start your journey
 - [ ] Claude Platform 101: 13 lessons, 1 quiz, 1.5 hr, badge
 
 Learn the products
-- [ ] Claude Code in action: 9 lessons, 1 quiz, 1 hr, badge
+- [ ] Claude Code in action: 9 lessons, 1 quiz, 1 hr, badge (lesson 1 read and noted 9 Dec 2026)
 - [ ] Introduction to Model Context Protocol: 10 lessons, 1 quiz, 1 hr, badge
 - [ ] Model Context Protocol: Advanced topics: 11 lessons, 1 quiz, 1.5 hr, badge
 - [ ] Introduction to subagents: 4 lessons, 45 min, no badge listed

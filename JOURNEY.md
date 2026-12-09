@@ -37,3 +37,9 @@ Read all 11 lessons of Introduction to Claude Tag and wrote a note for each in n
 The lesson that matters most for Roxan is lesson 6: memory holds what is learned and rules being tried, instructions hold rules that have to hold every time, and anything that must never happen belongs in a block, not a sentence. Sections 15 to 17 added to ROXAN-BIBLE.md.
 
 The hands-on steps in the Tag course need Claude Tag installed in a Slack workspace. I can't tell if SkyCastle has it, so those are still to do.
+
+9 December 2026
+
+Claude Code in action
+
+Started lesson 1 of 9, Steering long sessions. Note is in notes/claude-code-in-action/. Scope with plan mode, then steer with compact, rewind, goal, loop and worktrees. I'm doing the 4-question quiz myself. Added section 18 to ROXAN-BIBLE.md.
