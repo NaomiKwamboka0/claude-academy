@@ -60,4 +60,4 @@ Read all 5 lessons the same afternoon and wrote a note for each in notes/human-a
 
 The Academy now shows six courses completed: Claude 101, Claude Code 101, Cowork, Claude Code in action, Introduction to MCP and Building effective human-agent teams. Claude Tag is still waiting on its quiz.
 
-Read all 13 lessons of Claude Platform 101, with a short note for each in notes/claude-platform-101/. Added section 25 to ROXAN-BIBLE.md. The 5-question quiz is mine to answer.
+Read all 13 lessons of Claude Platform 101, with a short note for each in notes/claude-platform-101/. Added section 25 to ROXAN-BIBLE.md. I took the 5-question quiz, and the badge was issued 14 December 2026.

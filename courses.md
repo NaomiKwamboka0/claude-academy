@@ -7,7 +7,7 @@ Start your journey
 - [x] Claude Code 101: 12 lessons, 1 quiz, 1.5 hr, badge (done 7 Dec 2026, 4/4)
 - [x] Introduction to Claude Cowork: 14 lessons, 1 quiz, 2.5 hr, badge (done 7 Dec 2026, 10/10)
 - [ ] Introduction to Claude Tag: 11 lessons read and noted 7 Dec 2026, quiz waiting (daily badge limit), badge
-- [ ] Claude Platform 101: 13 lessons read and noted 14 Dec 2026, quiz waiting, badge
+- [x] Claude Platform 101: 13 lessons, 1 quiz, 1.5 hr, badge (done 14 Dec 2026)
 
 Learn the products
 - [x] Claude Code in action: 9 lessons, 1 quiz, 1 hr, badge (shown as completed on the Academy)

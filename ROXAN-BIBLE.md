@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and all 9 lessons of Claude Code in action (quiz pending), the lessons of Introduction to MCP, Building effective human-agent teams, and all 13 lessons of Claude Platform 101 (quiz pending).
+Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and all 9 lessons of Claude Code in action (quiz pending), the lessons of Introduction to MCP, Building effective human-agent teams, and Claude Platform 101 (badge earned 14 Dec 2026).
 
 1. Before any task
 
