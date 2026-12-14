@@ -55,3 +55,9 @@ Read and noted all the lessons the same day, in notes/mcp-intro/. Tools are cont
 Building effective human-agent teams
 
 Read all 5 lessons the same afternoon and wrote a note for each in notes/human-agent-teams/. The idea that stayed with me: if it isn't written down where the agent can reach it, the agent doesn't know it exists. Roxan is still single-player today. She acts as me, and only I see what she does. Added section 24 to ROXAN-BIBLE.md. The course quiz is still to do, and the reflection questions in each note are mine.
+
+14 December 2026
+
+The Academy now shows six courses completed: Claude 101, Claude Code 101, Cowork, Claude Code in action, Introduction to MCP and Building effective human-agent teams. Claude Tag is still waiting on its quiz.
+
+Read all 13 lessons of Claude Platform 101, with a short note for each in notes/claude-platform-101/. Added section 25 to ROXAN-BIBLE.md. The 5-question quiz is mine to answer.

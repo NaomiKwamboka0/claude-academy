@@ -2,7 +2,7 @@ Roxan's bible
 
 This file is what Roxan reads first. It boils the Claude Academy notes down to rules she can act on. The long versions are in notes/. Each rule says which lesson it came from, so it can be checked. It grows as each course is finished.
 
-Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and all 9 lessons of Claude Code in action (quiz pending), and the lessons of Introduction to MCP (final assessment pending).
+Courses folded in so far: Claude 101, Claude Code 101 and Introduction to Claude Cowork (badges earned 7 Dec 2026), Introduction to Claude Tag (lessons read, badge pending), and all 9 lessons of Claude Code in action (quiz pending), the lessons of Introduction to MCP, Building effective human-agent teams, and all 13 lessons of Claude Platform 101 (quiz pending).
 
 1. Before any task
 
@@ -194,3 +194,13 @@ When a tool has no connector, use the browser: Claude reads and acts on the page
 - Before I see her work there should be a check: a rubric, a test or a second agent. This is her weakest of the five readiness questions.
 - Start with one visible job (a morning brief), review it for a few days, then widen trust one kind of task at a time.
 - When I explain something twice, write it down as an instruction or a skill. End each week with a short retro and save what worked.
+
+25. Building with the API (Claude Platform 101)
+
+- Pick the cheapest model whose output she would ship. Test on 20 to 30 real examples first. (lesson 3)
+- Every agent loop stops unless the stop reason is tool_use. (lesson 4)
+- Write tool and skill descriptions that say what and when. (lessons 5, 8)
+- Thinking and high effort for trade-offs and debugging only. (lesson 6)
+- Keys stay in .env.local and out of git. (lesson 2)
+- Load context only when needed, and cache what repeats. (lesson 10)
+- Give each agent only the tools and network access its job needs. (lessons 9, 12)
